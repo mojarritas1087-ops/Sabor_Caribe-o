@@ -105,7 +105,7 @@ Se valida primero con datos simulados y un registro real en hoja de cálculo, si
 - Pedidos aceptados por los chefs.
 - Calificación promedio de las reseñas y usuarios que repiten.
 
-## 6. Resumen financiero (escenario optimista)
+## 6. Resumen financiero 
 
 - Inversión necesaria: cerca de $14,5 millones ($8,45 M de arranque + $6 M para cubrir el mayor faltante de caja, en el mes 6).
 - El negocio pierde durante los primeros 6 meses y da utilidad desde el mes 7.
